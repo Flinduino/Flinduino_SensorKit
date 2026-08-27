@@ -17,7 +17,7 @@
 #include "DHT.h"                        	// Temp & Humidity
 #include "DHT20.h"                        	// Temp & Humidity
 #include "U8x8lib.h"                    	// OLED Display
-#include "U8G2lib.h"						// OLED Graphics Library
+#include "U8g2lib.h"						// OLED Graphics Library
 
 
 
